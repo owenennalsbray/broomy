@@ -1,8 +1,8 @@
 # Broomy
 
-A desktop application for managing multiple AI coding agent sessions across different repositories. See all your agent sessions at a glance, monitor their status, and interact with them through embedded terminals.
+A desktop application for managing parallel AI coding agent sessions. See all your agent sessions at a glance, easily tell which ones need help, get AI-assisted reviews, and use configurable quick action buttons to guide agents through your preferred workflows. 
 
-Built with Electron, React, and xterm.js.
+Open source, and works with all CLI agents (tested with Claude Code, Codex, and Gemini)
 
 ## Features
 
